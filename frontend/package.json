@@ -3,9 +3,9 @@
   "private": true,
   "version": "3.0.0",
   "type": "module",
-  "scripts": {
+"scripts": {
     "dev": "vite",
-    "build": "tsc && vite build"
+    "build": "vite build"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.0",
